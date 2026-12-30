@@ -1,0 +1,100 @@
+ /* Body Styling */
+body {
+    background-color: #f2f5f8;
+    font-family: Arial;
+    color: #333333;
+}
+
+/* Main Container */
+.container {
+    width: 650px;
+    margin: 20px auto;
+    padding: 15px;
+    background-color: white;
+    border: 3px solid #315775;
+    border-radius: 12px;
+}
+
+/* Main Heading */
+h1 {
+    background-color: #12365b;
+    color: white;
+    font-size: 24px;
+    padding: 15px;
+    margin: 0;
+    border-radius: 8px;
+}
+
+/* Description */
+.description {
+    font-size: 13px;
+    color: gray;
+    margin: 15px;
+}
+
+/* Form Box */
+.form-box {
+    width: 450px;
+    margin: 15px auto;
+    padding: 15px;
+    background-color: #f8fbfd;
+    border: 1px solid gray;
+    border-radius: 10px;
+}
+
+/* Form Heading */
+h2 {
+    color: #12365b;
+    font-size: 20px;
+}
+
+/* Labels */
+label {
+    display: inline-block;
+    width: 125px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+/* Input Fields */
+input, select, textarea {
+    width: 280px;
+    height: 22px;
+    padding: 3px;
+    border: 1px solid gray;
+    border-radius: 5px;
+    margin-bottom: 7px;
+}
+
+/* Gender */
+.gender {
+    display: inline-block;
+    width: 280px;
+    font-size: 12px;
+}
+
+.gender input {
+    width: auto;
+    height: auto;
+}
+
+/* Address */
+textarea {
+    height: 30px;
+}
+
+/* Buttons */
+button {
+    background-color: #1681cf;
+    color: white;
+    padding: 8px 20px;
+    border: none;
+    border-radius: 5px;
+    margin: 5px;
+}
+
+/* Reset Button */
+.reset {
+    background-color: #607080;
+}
+
